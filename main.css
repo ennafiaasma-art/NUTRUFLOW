@@ -1,0 +1,17 @@
+#app {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+#app #card {
+  border-radius: 12px;
+  overflow: hidden;
+  width: 33%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+#app #card img {
+  width: 40%;
+  height: 10%;
+}
+
+/*# sourceMappingURL=main.css.map */

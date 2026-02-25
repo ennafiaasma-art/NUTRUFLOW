@@ -19,7 +19,7 @@ export async function getRecipes(){
  const card=document.getElementById("card");
  app.innerHTML="";
   recipes.forEach( (recipe)=> {
-    card.innerHTML+= `<div class="cards">
+    card.innerHTML+= `<div class="rec">
         <img src="${recipe.image}" />
         <h3>${recipe.name}</h3>        
       </div>

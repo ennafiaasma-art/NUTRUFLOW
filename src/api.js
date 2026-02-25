@@ -1,3 +1,5 @@
+// import { createElement } from "react";
+
 export async function getRecipes(){
 
     try{
@@ -6,23 +8,31 @@ export async function getRecipes(){
         const data=await recipes.json()
        
           console.log(data.recipes);
+          
 
     }catch(error){
         console.error(error);
         
     }
-    
+      return data.recipes;
  }
  export  function displayRecipes(recipes){
-    return` <div  class="cardpr">
+ const app=document.getElementById("app");
+ app.innerHTML="";
+  recipes.forEach(recipe => {
+    container.innerHTML += `
+      <div class="card">
+        <img src="${recipe.image}" />
+        <h3>${recipe.name}</h3>
+        <p>Temps: ${recipe.name} min</p>
+      </div>
+    `;
+   
+    
+ });
 
-
-        <img src="${data.recipes.name+1}"alt="recete">
-        <h1></h1>
-        <p></p>
-    </div>
-`
 
 
 
  }
+ displayRecipes()

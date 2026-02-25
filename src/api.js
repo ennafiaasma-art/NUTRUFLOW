@@ -6,33 +6,24 @@ export async function getRecipes(){
 
         const recipes=await fetch('https://dummyjson.com/recipes');
         const data=await recipes.json()
-       
           console.log(data.recipes);
-          
+      return data.recipes;
 
     }catch(error){
         console.error(error);
         
     }
-      return data.recipes;
  }
  export  function displayRecipes(recipes){
  const app=document.getElementById("app");
+ const card=document.getElementById("card");
  app.innerHTML="";
-  recipes.forEach(recipe => {
-    container.innerHTML += `
-      <div class="card">
+  recipes.forEach( (recipe)=> {
+    card.innerHTML+= `<div class="cards">
         <img src="${recipe.image}" />
-        <h3>${recipe.name}</h3>
-        <p>Temps: ${recipe.name} min</p>
+        <h3>${recipe.name}</h3>        
       </div>
     `;
-   
-    
+    app.appendChild(card)
  });
-
-
-
-
  }
- displayRecipes()

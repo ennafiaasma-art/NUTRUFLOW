@@ -1,8 +1,8 @@
-import {getRecipes} from "/src/api.js"
-import {displayRecipes} from "/src/api.js"
+import {getRecipes} from "./api.js"
+import {displayRecipes} from "./api.js"
+async function init() {
+  const recipes = await getRecipes();
+  displayRecipes(recipes);
+}
 
-
-
-
-getRecipes ()
-displayRecipes()
+init();

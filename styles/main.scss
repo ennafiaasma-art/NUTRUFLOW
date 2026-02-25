@@ -1,13 +1,15 @@
- 
+ .app{
    
-   
-   
-   
-   body {
-  background-image: url(' url(téléchargement(1).jpg)');
-  background-size: cover;    
-  background-repeat: no-repeat; 
-  background-position: center;  
-  background-attachment: fixed; 
-}
+display: flex;
+justify-content: center;
+justify-items: center;
+    width: 394;
+    height: 493;
+    background-color: red;
+     #card{
+
+
+        
+     }
+ }
 

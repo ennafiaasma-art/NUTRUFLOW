@@ -1,7 +1,27 @@
-.cardp{
-display: flex;
-justify-content: center;
-justify-items: center;
-    width: 394;
-    height: 493;
+#app{
+
+  width: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  img {
+    width: 30%;
+    height: 20px;
+    object-fit: cover;
+  }
+
+  &__title {
+    padding: 15px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-align: center;
+    color: #333;
+  }
 }

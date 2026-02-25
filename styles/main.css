@@ -1,0 +1,10 @@
+@charset "UTF-8";
+body {
+  background-image: url(" url(téléchargement(1).jpg)");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/*# sourceMappingURL=main.css.map */

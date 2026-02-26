@@ -14,16 +14,39 @@ export async function getRecipes(){
         
     }
  }
- export  function displayRecipes(recipes){
- const app=document.getElementById("app");
- const card=document.getElementById("card");
- app.innerHTML="";
-  recipes.forEach( (recipe)=> {
-    card.innerHTML+= `<div class="rec">
+export function displayRecipes(recipes) {
+  const card = document.getElementById("card");
+  const app = document.getElementById("app");
+
+  app.innerHTML = "";
+
+  recipes.forEach((recipe) => {
+
+    let color = "";
+
+    if (recipe.caloriesPerServing < 400) {
+      color = "green";
+    } else if (recipe.caloriesPerServing >= 400 && recipe.caloriesPerServing < 800) {
+      color = "orange";
+    } else {
+      color = "red";
+    }
+
+    card.innerHTML += `
+      <div class="rec">
         <img src="${recipe.image}" />
-        <h3>${recipe.name}</h3>        
+        <h3>${recipe.name}</h3>   
+        <h4 style="color:${color}">
+          ${recipe.caloriesPerServing} kcal
+        </h4>      
       </div>
     `;
     app.appendChild(card)
- });
- }
+  });
+
+
+
+
+  
+}
+

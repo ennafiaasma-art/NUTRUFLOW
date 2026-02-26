@@ -2,16 +2,44 @@
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
-}
-#app #card {
-  border-radius: 12px;
-  overflow: hidden;
-  width: 33%;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  justify-content: center;
+  align-items: center;
+  background-color: #02172B;
+  color: white;
 }
 #app #card img {
-  width: 40%;
-  height: 10%;
+  width: 283px;
+  height: 174px;
+  gap: 15px;
+}
+
+.spinner {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 40px;
+}
+
+.spinner span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  background: #999;
+  border-radius: 50%;
+  transform: rotate(calc(var(--i) * 22.5deg)) translate(60px);
+  animation: fade 1.2s linear infinite;
+  animation-delay: calc(var(--i) * 0.075s);
+}
+
+@keyframes fade {
+  0% {
+    background: #000;
+  }
+  100% {
+    background: #ccc;
+  }
 }
 
 /*# sourceMappingURL=main.css.map */

@@ -1,50 +1,73 @@
 
-// @import "_variable";
+@use "_variable";
 #app {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
+  display:variable.$display;
+ gap:variable.$gap;
+ flex-wrap:variable.$flex-wrap ;
+ 
   
- justify-content: center;
- align-items: center;
- background-color: #02172B;
- color:white;
+
+ align-items:variable.$align-items;
+ justify-content: variable.$justify-content;
+ background:variable.$background-color;
+ 
+ color:variable.$color;
 
 #card {
-  
+  display: flex;
+   gap:variable.$gap;
+ 
+  flex-wrap: variable.$flex-wrap;
+  padding: 3px;
   img {
     width:283px ;
     height: 174px;
-    gap: 15px;
+      gap:variable.$gap;
+  
+    border-radius: 20px;
+   
     
   }
 
 }}
-.spinner {
-  position: relative;
-  width: 150px;
-  height: 150px;
-  margin: 0 auto 40px;
+
+
+#cok{
+   padding: 4px;
+    gap:variable.$gap;
+   
+
+   
+
 }
 
-.spinner span {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 12px;
-  height: 12px;
-  background: #999;
-  border-radius: 50%;
-  transform: rotate(calc(var(--i) * 22.5deg)) translate(60px);
-  animation: fade 1.2s linear infinite;
-  animation-delay: calc(var(--i) * 0.075s);
-}
 
-@keyframes fade {
-  0% {
-    background: #000;
-  }
-  100% {
-    background: #ccc;
-  }
-}
+
+// .spinner {
+//   position: relative;
+//   width: 150px;
+//   height: 150px;
+//   margin: 0 auto 40px;
+// }
+
+// .spinner span {
+//   position: absolute;
+//   top: 50%;
+//   left: 50%;
+//   width: 12px;
+//   height: 12px;
+//   background: #999;
+//   border-radius: 50%;
+//   transform: rotate(calc(var(--i) * 22.5deg)) translate(60px);
+//   animation: fade 1.2s linear infinite;
+//   animation-delay: calc(var(--i) * 0.075s);
+// }
+
+// @keyframes fade {
+//   0% {
+//     background: #000;
+//   }
+//   100% {
+//     background: #ccc;
+//   }
+// }

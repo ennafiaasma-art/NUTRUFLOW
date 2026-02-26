@@ -1,1 +1,1 @@
-{"version":3,"sourceRoot":"","sources":["styles/_cards.scss"],"names":[],"mappings":"AAEA;EACE;EACA;EACA;EAED;EACA;EACA;EACA;;AAIC;EACE;EACA;EACA;;;AAKJ;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;IACE;;EAEF;IACE","file":"main.css"}
+{"version":3,"sourceRoot":"","sources":["styles/_cards.scss","styles/_variable.scss"],"names":[],"mappings":"AAEA;EACE,SCHO;EDIR,KCHK;EDIL,WCEW;EDEX,aCNa;EDOb,iBCNgB;EDOhB,YCNkB;EDQlB,OCPM;;ADSP;EACE;EACC,KChBG;EDkBJ,WCZU;EDaV;;AACA;EACE;EACA;EACE,KCvBA;EDyBF;;;AAQJ;EACG;EACC,KCnCE","file":"main.css"}

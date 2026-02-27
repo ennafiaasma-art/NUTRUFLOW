@@ -20,9 +20,39 @@
   border-radius: 20px;
 }
 
+body {
+  background: #02172B;
+}
+
 #cok {
-  padding: 4px;
+  padding: 15px;
+  width: 500px;
   gap: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 5px;
+  border-color: black;
+  border-radius: 20px;
+  background-color: #A7A0A0;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: large;
+  color: rgb(235, 175, 10);
+  background: #02172B;
+  padding: 20px;
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: azure;
 }
 
 /*# sourceMappingURL=main.css.map */

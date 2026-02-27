@@ -17,38 +17,59 @@ export async function getRecipes(){
 export function displayRecipes(recipes) {
   const card = document.getElementById("card");
   const app = document.getElementById("app");
+  const input=document.getElementById("cok")
 
   app.innerHTML = "";
-
-  recipes.forEach((recipe) => {
-
+ for( let i=0;i<recipes.length;i++){
     let color = "";
 
-    if (recipe.caloriesPerServing < 400) {
+    if (recipes[i].caloriesPerServing < 400) {
       color = "green";
-    } else if (recipe.caloriesPerServing >= 400 && recipe.caloriesPerServing < 800) {
+    } else if (recipes[i].caloriesPerServing >= 400 && recipes[i].caloriesPerServing < 800) {
       color = "orange";
     } else {
       color = "red";
     }
+  // }
+
+  // recipes.forEach((recipe) => {
+
+  //   let color = "";
+
+  //   if (recipe.caloriesPerServing < 400) {
+  //     color = "green";
+  //   } else if (recipe.caloriesPerServing >= 400 && recipe.caloriesPerServing < 800) {
+  //     color = "orange";
+  //   } else {
+  //     color = "red";
+  //   }
+
+  
+
+   
 
     card.innerHTML += `
       <div class="rec">
-        <img src="${recipe.image}" />
-        <h3>${recipe.name}</h3>   
+        <img src="${recipes[i].image}" />
+        <h3>${recipes[i].name}</h3>   
         <h4 style="color:${color}">
-          ${recipe.caloriesPerServing} kcal
+          ${recipes[i].caloriesPerServing} kcal
         </h4>      
       </div>
     `;
     app.appendChild(card)
-  });
-
-
-
+  }
+  
 
   
 }
+
+
+
+
+
+
+
 
 // export function loader(){
 // return`  <div class="spinner">

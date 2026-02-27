@@ -30,14 +30,46 @@
   }
 
 }}
-
+body{
+  background:variable.$background-color;
+}
 
 #cok{
-   padding: 4px;
+   padding: 15px;
+  width: 500px;
     gap:variable.$gap;
+    display: flex;
+    align-items:variable.$align-items;
+ justify-content: variable.$justify-content;
+border:5px;
+border-color: black;
+border-radius: 20px;
+background-color: #A7A0A0;
+   
+margin: 0 auto;
+
    
 
    
+
+}
+header{
+  display: flex;
+ align-items:variable.$align-items;
+ justify-content: variable.$justify-content;
+ font-size: large;
+ color: rgb(235, 175, 10);
+ background:variable.$background-color;
+  padding: 20px;
+
+
+}
+h1{
+    display: flex;
+    align-items:variable.$align-items;
+ justify-content: variable.$justify-content;
+ color: azure;
+
 
 }
 
